@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورتفولیو پروژه‌های الگوریتم</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/php.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>پروژه‌های ساختمان داده و الگوریتم</h1>
+            <p class="subtitle">ارائه راهکارهای بهینه برای مسائل کلاسیک</p>
+        </header>
+
+        <main>
+            <div class="carousel-container">
+                <button class="nav-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                
+                <div class="carousel-track-container">
+                    <ul class="carousel-track">
+                        <!-- Project 1 -->
+                        <li class="carousel-slide current-slide">
+                            <div class="project-card">
+                                <div class="project-info">
+                                    <h2>۱. مدیریت دانشجویان</h2>
+                                    <p class="description">
+                                        این پروژه یک سیستم ساده و کارآمد برای مدیریت اطلاعات دانشجویان است که امکان مرتب‌سازی و جستجوی سریع را فراهم می‌کند. هدف اصلی، نمایش کاربرد الگوریتم‌های پایه در پردازش داده‌های متنی و عددی است.
+                                    </p>
+                                    
+                                    <div class="tech-stack">
+                                        <div class="tech-item">
+                                            <h3>ساختمان داده: آرایه (Array)</h3>
+                                            <p>از آرایه استفاده کردیم چون تعداد دانشجویان مشخص است و دسترسی مستقیم به اندیس‌ها پیاده‌سازی را ساده می‌کند.</p>
+                                        </div>
+                                        <div class="tech-item">
+                                            <h3>الگوریتم: Bubble Sort & Binary Search</h3>
+                                            <p>برای مرتب‌سازی از روش حبابی استفاده شده که برای درک مفهوم جابجایی عالی است. برای جستجو از روش دودویی استفاده کردیم که در لیست‌های مرتب، سرعت بسیار بالایی دارد.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="code-editor">
+                                    <div class="editor-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="filename">tasks/1/main.php</span>
+                                    </div>
+                                    <pre><code class="language-php" id="code-1"></code></pre>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Project 2 -->
+                        <li class="carousel-slide">
+                            <div class="project-card">
+                                <div class="project-info">
+                                    <h2>۲. ماتریس خلوت (Sparse Matrix)</h2>
+                                    <p class="description">
+                                        این برنامه برای بهینه‌سازی حافظه در ماتریس‌هایی که اکثر خانه‌هایشان صفر است طراحی شده است. این پروژه شامل دو بخش تبدیل ماتریس معمولی به فشرده و برعکس است.
+                                    </p>
+                                    
+                                    <div class="tech-stack">
+                                        <div class="tech-item">
+                                            <h3>ساختمان داده: آرایه سه‌ستونی</h3>
+                                            <p>به جای ذخیره تمام صفرها، فقط سطر، ستون و مقدار عناصر غیرصفر را نگه می‌داریم. این کار در ماتریس‌های بزرگ باعث صرفه‌جویی چشمگیر در حافظه می‌شود.</p>
+                                        </div>
+                                        <div class="tech-item">
+                                            <h3>الگوریتم: فشرده‌سازی داده</h3>
+                                            <p>الگوریتم با پیمایش ماتریس، تنها مقادیر ارزشمند را استخراج کرده و در ساختار جدید ذخیره می‌کند. این روش پایه بسیاری از فرمت‌های فشرده‌سازی است.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="code-editor-container">
+                                    <div class="code-editor half-height">
+                                        <div class="editor-header">
+                                            <span class="dot red"></span>
+                                            <span class="dot yellow"></span>
+                                            <span class="dot green"></span>
+                                            <span class="filename">tasks/2/main.php (تبدیل به فشرده)</span>
+                                        </div>
+                                        <pre><code class="language-php" id="code-2-1"></code></pre>
+                                    </div>
+                                    <div class="code-editor half-height">
+                                        <div class="editor-header">
+                                            <span class="dot red"></span>
+                                            <span class="dot yellow"></span>
+                                            <span class="dot green"></span>
+                                            <span class="filename">tasks/2/main_2.php (تبدیل به معمولی)</span>
+                                        </div>
+                                        <pre><code class="language-php" id="code-2-2"></code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Project 3 -->
+                        <li class="carousel-slide">
+                            <div class="project-card">
+                                <div class="project-info">
+                                    <h2>۳. لیست پیوندی مرتب</h2>
+                                    <p class="description">
+                                        پیاده‌سازی یک لیست پیوندی که اعداد را همیشه به صورت مرتب نگه می‌دارد. در این سیستم، هر عدد جدید بلافاصله در جای صحیح خود قرار می‌گیرد.
+                                    </p>
+                                    
+                                    <div class="tech-stack">
+                                        <div class="tech-item">
+                                            <h3>ساختمان داده: لیست پیوندی (Linked List)</h3>
+                                            <p>از لیست پیوندی استفاده کردیم تا بتوانیم بدون نیاز به جابجایی تمام عناصر (برخلاف آرایه)، عناصر جدید را به راحتی اضافه کنیم.</p>
+                                        </div>
+                                        <div class="tech-item">
+                                            <h3>الگوریتم: درج مرتب (Sorted Insert)</h3>
+                                            <p>این الگوریتم با پیمایش لیست، مکان دقیق عدد جدید را پیدا کرده و گره جدید را آنجا پیوند می‌زند. این کار باعث می‌شود لیست همیشه منظم باقی بماند.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="code-editor">
+                                    <div class="editor-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="filename">tasks/3/main.php</span>
+                                    </div>
+                                    <pre><code class="language-php" id="code-3"></code></pre>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="nav-btn next" onclick="moveSlide(1)">&#10095;</button>
+            </div>
+            
+            <div class="carousel-indicators">
+                <button class="indicator current-indicator" onclick="currentSlide(0)"></button>
+                <button class="indicator" onclick="currentSlide(1)"></button>
+                <button class="indicator" onclick="currentSlide(2)"></button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
